@@ -1,0 +1,55 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Wrangler
+.wrangler/
+.mf/
+dist/
+worker/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.claude
+
+# Claude AI settings (contains local preferences)
+.claude/settings.local.json
+
+# Iframely specific
+iframely/config.local.js
+iframely/config.*.js
+!iframely/config.local.js.SAMPLE
+iframely/whitelist/*.json
+!iframely/whitelist/README.md
+iframely/node_modules/
+iframely/.wrangler/
+
+# Logs
+logs/
+*.log
+
+# Build output
+build/
+out/
+
+# Cache
+.cache/
+.temp/
+tmp/
+
+# OS generated files
+Thumbs.db

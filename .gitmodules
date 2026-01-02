@@ -1,0 +1,3 @@
+[submodule "iframely"]
+	path = iframely
+	url = https://github.com/itteco/iframely.git
